@@ -8242,15 +8242,15 @@
     "borders": [
       {
         "rate": "YEN_4_3",
-        "baselineValue": 25.1
+        "baselineValue": 28.1
       },
       {
         "rate": "YEN_4",
-        "baselineValue": 27.0
+        "baselineValue": 30.3
       },
       {
         "rate": "YEN_1",
-        "baselineValue": 21.6
+        "baselineValue": 24.2
       }
     ]
   },
