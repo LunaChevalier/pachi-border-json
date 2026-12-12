@@ -8487,5 +8487,194 @@
         "baselineValue": 14.5
       }
     ]
+  },
+  {
+    "id": "5134",
+    "name": "e花の慶次〜雲のかなたに",
+    "kana": "はなのけいじ くものかなたに",
+    "url": "https://p-town.dmm.com/machines/5134",
+    "releaseDate": "2026-12-07",
+    "borders": [
+      {
+        "rate": "YEN_4_3",
+        "baselineValue": 15.6
+      },
+      {
+        "rate": "YEN_4",
+        "baselineValue": 16.8
+      },
+      {
+        "rate": "YEN_1",
+        "baselineValue": 13.4
+      }
+    ]
+  },
+  {
+    "id": "5124",
+    "name": "e女神のカフェテラスヒロインsコレクション",
+    "kana": "めがみのかふぇてらすひろいんずこれくしょん",
+    "url": "https://p-town.dmm.com/machines/5124",
+    "releaseDate": "2026-12-07",
+    "borders": [
+      {
+        "rate": "YEN_4_3",
+        "baselineValue": 29.3
+      },
+      {
+        "rate": "YEN_4",
+        "baselineValue": 31.6
+      },
+      {
+        "rate": "YEN_1",
+        "baselineValue": 25.3
+      }
+    ]
+  },
+  {
+    "id": "5117",
+    "name": "eフィーバーBASTARD!! -暗黒の破壊神- Light ver.",
+    "kana": "ばすたーど あんこくのはかいしん らいと ばーじょん",
+    "url": "https://p-town.dmm.com/machines/5117",
+    "releaseDate": "2026-12-07",
+    "borders": [
+      {
+        "rate": "YEN_4_3",
+        "baselineValue": 15.3
+      },
+      {
+        "rate": "YEN_4",
+        "baselineValue": 16.5
+      },
+      {
+        "rate": "YEN_1",
+        "baselineValue": 13.2
+      }
+    ]
+  },
+  {
+    "id": "5116",
+    "name": "eフィーバーダンベル何キロ持てる？2 77ver.",
+    "kana": "だんべるなんきろもてる2 77ばーじょん",
+    "url": "https://p-town.dmm.com/machines/5116",
+    "releaseDate": "2026-12-07",
+    "borders": [
+      {
+        "rate": "YEN_4_3",
+        "baselineValue": 16.3
+      },
+      {
+        "rate": "YEN_4",
+        "baselineValue": 17.6
+      },
+      {
+        "rate": "YEN_1",
+        "baselineValue": 14.1
+      }
+    ]
+  },
+  {
+    "id": "5107",
+    "name": "e シャングリラ・フロンティア",
+    "kana": "しゃんぐりら ふろんてぃあ",
+    "url": "https://p-town.dmm.com/machines/5107",
+    "releaseDate": "2026-12-07",
+    "borders": [
+      {
+        "rate": "YEN_4_3",
+        "baselineValue": 15.6
+      },
+      {
+        "rate": "YEN_4",
+        "baselineValue": 16.8
+      },
+      {
+        "rate": "YEN_1",
+        "baselineValue": 13.4
+      }
+    ]
+  },
+  {
+    "id": "5103",
+    "name": "eミリオンゴッド-天空の雷撃-",
+    "kana": "みりおんごっど てんくうのらいげき",
+    "url": "https://p-town.dmm.com/machines/5103",
+    "releaseDate": "2026-12-07",
+    "borders": [
+      {
+        "rate": "YEN_4_3",
+        "baselineValue": 27.7
+      },
+      {
+        "rate": "YEN_4",
+        "baselineValue": 29.8
+      },
+      {
+        "rate": "YEN_1",
+        "baselineValue": 23.8
+      }
+    ]
+  },
+  {
+    "id": "5099",
+    "name": "P大海物語4スペシャル BLACK PLUS",
+    "kana": "おおうみものがたり4すぺしゃる ぶらっく ぷらす",
+    "url": "https://p-town.dmm.com/machines/5099",
+    "releaseDate": "2026-12-07",
+    "borders": [
+      {
+        "rate": "YEN_4_3",
+        "baselineValue": 16.2
+      },
+      {
+        "rate": "YEN_4",
+        "baselineValue": 17.5
+      },
+      {
+        "rate": "YEN_1",
+        "baselineValue": 14.0
+      }
+    ]
+  },
+  {
+    "id": "5098",
+    "name": "P大海物語5スペシャル 赤セルver.",
+    "kana": "おおうみものがたり5すぺしゃる あかせるばーじょん",
+    "url": "https://p-town.dmm.com/machines/5098",
+    "releaseDate": "2026-12-07",
+    "borders": [
+      {
+        "rate": "YEN_4_3",
+        "baselineValue": 16.4
+      },
+      {
+        "rate": "YEN_4",
+        "baselineValue": 17.7
+      },
+      {
+        "rate": "YEN_1",
+        "baselineValue": 14.2
+      }
+    ]
+  },
+  {
+    "id": "5097",
+    "name": "e大海物語5スペシャル 319遊タイムver.",
+    "kana": "おおうみものがたり5すぺしゃる 319ゆうたいむばーじょん",
+    "url": "https://p-town.dmm.com/machines/5097",
+    "releaseDate": "2026-12-07",
+    "borders": [
+      {
+        "rate": "YEN_4_3",
+        "baselineValue": 16.4
+      },
+      {
+        "rate": "YEN_4",
+        "baselineValue": 17.7
+      },
+      {
+        "rate": "YEN_1",
+        "baselineValue": 14.2
+      }
+    ]
   }
 ]
