@@ -8676,5 +8676,76 @@
         "baselineValue": 14.2
       }
     ]
+  },
+  {
+    "id": "5155",
+    "name": "e ゴジラ対エヴァンゲリオン 〜WIND BURST〜",
+    "kana": "ごじらたいえゔぁんげりおん ういんどばーすと",
+    "url": "https://p-town.dmm.com/machines/5155",
+    "releaseDate": "2026-12-21",
+    "borders": [
+      {
+        "rate": "YEN_4_3",
+        "baselineValue": 16.3
+      },
+      {
+        "rate": "YEN_4",
+        "baselineValue": 17.6
+      },
+      {
+        "rate": "YEN_1",
+        "baselineValue": 14.1
+      }
+    ]
+  },
+  {
+    "id": "5154",
+    "name": "eいせれべ　逆転劇への道ver.",
+    "kana": "いせれべ　ぎゃくてんげきへのみちばーじょん",
+    "url": "https://p-town.dmm.com/machines/5154",
+    "releaseDate": "2026-12-21",
+    "borders": [
+      {
+        "rate": "YEN_4_3",
+        "baselineValue": 25.3
+      },
+      {
+        "rate": "YEN_4",
+        "baselineValue": 27.3
+      },
+      {
+        "rate": "YEN_1",
+        "baselineValue": 21.8
+      }
+    ]
+  },
+  {
+    "id": "5153",
+    "name": "e牙狼13 ハガネを継ぐ者",
+    "kana": "がろ13 はがねをつぐもの",
+    "url": "https://p-town.dmm.com/machines/5153",
+    "releaseDate": "2026-12-21",
+    "borders": [
+      {
+        "rate": "YEN_4_3",
+        "baselineValue": 15.3
+      },
+      {
+        "rate": "YEN_4",
+        "baselineValue": 16.5
+      },
+      {
+        "rate": "YEN_1",
+        "baselineValue": 13.2
+      }
+    ]
+  },
+  {
+    "id": "5133",
+    "name": "e ソードアート・オンライン ファントム・バレット",
+    "kana": "そーどあーと おんらいん ふぁんとむ ばれっと",
+    "url": "https://p-town.dmm.com/machines/5133",
+    "releaseDate": "2026-12-21",
+    "borders": []
   }
 ]
